@@ -1,0 +1,67 @@
+# ===========================================
+# ☕ .gitignore
+# ===========================================
+
+# --- 🔐 보안: 절대 커밋하면 안 되는 파일 ---
+src/client_secret.json   # Google OAuth 클라이언트 자격증명
+src/token.json           # OAuth 액세스 토큰 (구 token.pickle 포함)
+src/token.pickle
+
+# --- 🎬 output: 렌더링된 대용량 MP4 결과물 ---
+output/
+*.mp4
+
+# --- 🎵 assets/music, ambient: 저작권 음원은 Git에 올리지 않음 ---
+assets/music/
+assets/ambient/
+
+# --- 🐍 Python 캐시 및 가상환경 ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# --- 🪵 로그 파일 ---
+*.log
+pipeline.log
+
+# --- 🗃️ 임시 파일 ---
+output/temp_mixed.mp3
+output/timestamps.txt
+*.tmp
+*.bak
+
+# --- 💻 OS / 에디터 생성 파일 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# --- 🧱 Node / JS 개발 환경 ---
+node_modules/
+package-lock.json
+yarn.lock
+yarn-error.log
+pnpm-lock.yaml
+npm-debug.log*
+
+# --- 🏗️ 빌드/배포 출력 ---
+.next/
+out/
+dist/
+build/
+.cache/
+coverage/
+
+# --- 🔑 환경 변수 ---
+.env
+.env.local
+.env.development
+.env.test
+.env.production
